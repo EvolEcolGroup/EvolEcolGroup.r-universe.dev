@@ -37,6 +37,11 @@
     {
         "package": "tidygensel",
         "url": "https://github.com/EvolEcolGroup/tidygensel",
-        "branch" : "dev"
+        "branch" : "main"
+    },
+    {
+        "package": "tidytracks",
+        "url": "https://github.com/EvolEcolGroup/tidytracks",
+        "branch" : "main"
     }
 ]
