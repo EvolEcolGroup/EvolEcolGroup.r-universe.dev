@@ -40,6 +40,11 @@
         "branch" : "main"
     },
     {
+        "package": "move2utils",
+        "url": "https://github.com/move2universe/move2utils",
+        "branch" : "main"
+    },
+    {
         "package": "tidytracks",
         "url": "https://github.com/EvolEcolGroup/tidytracks",
         "branch" : "main"
